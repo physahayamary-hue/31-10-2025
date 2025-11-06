@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+</head>
+<body>
+    <script>
+
+//task
+student={
+     name:"ani",
+      age:26,
+     course:"java",
+     marks:80
+  }
+
+let keys=Object.keys(student);
+console.log(keys);
+
+let values=Object.values(student);
+console.log(values);
+
+//add property
+
+let entries= Object.entries(student)
+console.log(entries)
+
+//assign
+
+Object.assign(student,{city:"tamilnadu"})
+console.log(student)
+
+//freeze
+
+Object.freeze(student)
+console.log(student);
+
+//task2
+
+const user = { name: "Rahi", city: "Chennai" };
+const details = { age: 22, course: "JavaScript" };
+
+
+ Object.assign(user, details)
+console.log(user)
+
+
+//Task 3:
+// Write a program that counts how many keys and values are in an object.
+let car = { brand: "BMW", model: "X5", year: 2022 };
+
+let Keyscount=Object.keys(car).length;
+console.log(Keyscount)
+
+let Valuescount=Object.values(car);
+console.log(Valuescount)
+
+
+// Task:4 Create a program to demonstrate how the event loop handles:
+//settimeout
+function greet (name){
+
+ name="Mary",
+
+    console.log("hello",+"name","!")
+}
+setTimeout(greet,1000,"Mary")
+
+setTimeout(()=>{
+
+    console.log("Hello Mary")
+},1000)
+
+
+//Promise
+Promise.resolve().then(()=>{
+            console.log("this is from promise(work compelted in one week )")
+        });
+        console.log("End");
+
+//task5
+// Print numbers 5,4,3,2,1 every second and then print "Time’s Up!"
+for(let i=5;i>=1; i--){
+ 
+console.log(i);
+
+}
+console.log("Time's Up");
+
+//task6
+setTimeout(()=>{
+            console.log("Welcome");
+        },1000);
+   setTimeout(()=>{
+            console.log("to");
+        },1000);
+   setTimeout(()=>{
+            console.log("javascript");
+        },1000);
+   setTimeout(()=>{
+            console.log("learning");
+        },1000);
+
+//task7
+ //Clock Display Using setInterval(), display the current time (HH:MM:SS) in the console every second.
+function displayTime() {
+  const now = new Date();
+  
+  // Get hours, minutes, and seconds
+  const hours = String(now.getHours()).padStart(2, '0');
+  const minutes = String(now.getMinutes()).padStart(2, '0');
+  const seconds = String(now.getSeconds()).padStart(2, '0');
+  
+  // Format and display the time
+  const timeString = `${hours}:${minutes}:${seconds}`;
+  console.log(timeString);
+}
+
+// Display time immediately
+displayTime();
+
+// Update every second (1000 milliseconds)
+setInterval(displayTime, 1000);
+   
+
+//Task 8:
+let count = 10;
+const timer = setInterval(() => {
+  console.log(count);
+  count--;
+  if (count === 0) {
+    clearInterval(timer);
+  }
+}, 1000);
+
+
+
+
+    </script>
+
+
+
+
+
+
+</body>
+</html>
